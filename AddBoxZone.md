@@ -1,3 +1,6 @@
+## Description
+Creates a BoxZone using [PolyZone](https://github.com/mkafrin/PolyZone/wiki/BoxZone) which can be interacted with.
+
 ## Format
 ```lua
 AddBoxZone(name: string, center: vector3, length: float, width: float, options: table, parameters: table)
