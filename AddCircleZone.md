@@ -1,3 +1,6 @@
+## Description
+Creates a CircleZone using [PolyZone](https://github.com/mkafrin/PolyZone/wiki/CircleZone) which can be interacted with.
+
 ## Format
 ```lua
 AddCircleZone(name: string, center: vector3, radius: float, options: table, parameters: table)
