@@ -1,6 +1,6 @@
 ## Format
 ```lua
-AddCircleZone(name: string, center: vector3, length: float, width: float, options: table, parameters: table)
+AddCircleZone(name: string, center: vector3, radius: float, options: table, parameters: table)
 
 options = {
     name: string -- Name of BoxZone
@@ -19,7 +19,7 @@ parameters= {
 
 ## Code Example
 ```lua
-    AddCircleZone("PoliceDuty", vector3(441.79, -982.07, 30.69), 0.4, 0.6, {
+    AddCircleZone("PoliceDuty", vector3(441.79, -982.07, 30.69), 1.4, {
 	name="PoliceDuty",
 	heading=91,
 	debugPoly=false,
