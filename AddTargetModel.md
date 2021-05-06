@@ -18,10 +18,11 @@ parameters= {
 
 ```lua
 Citizen.CreateThread(function()
-    local peds = {
-        `a_f_m_bevhills_02`,
+    local objects= {
+        `prop_cs_dumpster_01a`,
+        `prop_dumpster_02a`
     }
-    AddTargetModel(peds, {
+    AddTargetModel(objects, {
         options = {
             {
                 event = "Random 1event",
@@ -34,7 +35,7 @@ Citizen.CreateThread(function()
                 label = "Random 2",
             },
         },
-        job = {"police", "ambulance"}
+        job = {"all"}
         distance = 2.5
     })
 end)
