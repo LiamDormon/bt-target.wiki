@@ -22,6 +22,7 @@ parameters= {
 
 ## Code Example
 ```lua
+Citizen.CreateThread(function()
     AddCircleZone("PoliceDuty", vector3(441.79, -982.07, 30.69), 1.4, {
 	name="PoliceDuty",
 	heading=91,
@@ -44,4 +45,5 @@ parameters= {
         job = {"police", "ambulance", "mechanic"},
         distance = 1.5
     })
+end)
 ```
