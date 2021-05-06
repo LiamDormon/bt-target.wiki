@@ -2,7 +2,7 @@
 
 This is an actively maintained fork of brentN5s' bt-target resources. Here you can find documentation for the current features and use cases.
 
-## Table of Content
+## Client Exports
 
 - [AddBoxZone](https://github.com/Mojito-Fivem/bt-target/wiki/AddBoxZone)
 - [AddCircleZone](https://github.com/Mojito-Fivem/bt-target/wiki/AddCircleZone)
