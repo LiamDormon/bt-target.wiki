@@ -8,3 +8,6 @@ This is an actively maintained fork of brentN5s' bt-target resources. Here you c
 - [AddCircleZone](https://github.com/Mojito-Fivem/bt-target/wiki/AddCircleZone)
 - [AddTargetModel](https://github.com/Mojito-Fivem/bt-target/wiki/AddTargetModel)
 - [AddTargetBone](https://github.com/Mojito-Fivem/bt-target/wiki/AddTargetBone)
+
+## Useage Example
+- [Handling Interactions](https://github.com/Mojito-Fivem/bt-target/wiki/Handling-Interactions)
