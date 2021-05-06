@@ -25,14 +25,9 @@ Citizen.CreateThread(function()
     AddTargetModel(objects, {
         options = {
             {
-                event = "Random 1event",
+                event = "dumpster:search",
                 icon = "fas fa-dumpster",
-                label = "Random 1",
-            },
-            {
-                event = "Random 2event",
-                icon = "fas fa-dumpster",
-                label = "Random 2",
+                label = "Search Dumpster",
             },
         },
         job = {"all"}
