@@ -19,6 +19,12 @@ parameters= {
 ## Code Example
 ```lua
 Citizen.CreateThread(function()
+    local bones = {
+        "door_dside_f",
+        "door_dside_r",
+        "door_pside_f",
+        "door_pside_r"
+    }
     AddTargetBone(bones, {
 	options = {
 	    {
