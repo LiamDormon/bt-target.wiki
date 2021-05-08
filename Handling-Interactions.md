@@ -18,7 +18,7 @@ function IsNearDumpster()
 	local ped = PlayerPedId()
 	local coords = GetEntityCoords(ped)
 	for _, object in pairs(objects) do
-		if GetClosestObjectOfType(coords.x, coords.y, coords.z, 2.5, object, false, false, flase) then
+		if GetClosestObjectOfType(coords.x, coords.y, coords.z, 2.5, object, false, false, false) then
 			return true
 		end
 	end
