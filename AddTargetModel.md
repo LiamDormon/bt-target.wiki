@@ -28,9 +28,9 @@ Citizen.CreateThread(function()
                 event = "dumpster:search",
                 icon = "fas fa-dumpster",
                 label = "Search Dumpster",
+                job = {"all"}
             },
         },
-        job = {"all"}
         distance = 2.5
     })
 end)
