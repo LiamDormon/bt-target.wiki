@@ -31,14 +31,15 @@ Citizen.CreateThread(function()
 		event = "door",
 		icon = "fas fa-door-open",
 		label = "Toggle Door",
+                job = {"all"},
 	    },
 	    {
 		event = "unlock",
 		icon = "fas fa-door-open",
 		label = "Unlock Door",
+                job = {"all"},
 	    },
 	},
-	job = {"police", "ambulance", "mechanic"},
 	distance = 1.5
     })
 end)
