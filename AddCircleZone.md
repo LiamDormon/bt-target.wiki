@@ -35,14 +35,15 @@ Citizen.CreateThread(function()
                 event = "signon",
                 icon = "far fa-clipboard",
                 label = "Sign On",
+                job = {"police", "ambulance", "mechanic"},
             },
             {
                 event = "signoff",
                 icon = "far fa-clipboard",
                 label = "Sign Off",
+                job = {"police", "ambulance", "mechanic"},
             },
         },
-        job = {"police", "ambulance", "mechanic"},
         distance = 1.5
     })
 end)
