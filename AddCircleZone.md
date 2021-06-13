@@ -22,10 +22,7 @@ parameters= {
 Citizen.CreateThread(function()
     AddCircleZone("PoliceDuty", vector3(441.79, -982.07, 30.69), 1.4, {
 	name="PoliceDuty",
-	heading=91,
 	debugPoly=false,
-	minZ=30.79,
-	maxZ=30.99
     }, {
         options = {
             {
