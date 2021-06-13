@@ -7,10 +7,7 @@ AddCircleZone(name: string, center: vector3, radius: float, options: table, para
 
 options = {
     name: string -- Name of BoxZone
-    heading: float   -- Heading of BoxZone
-    debugPoly: boolean    -- Toggle debug drawing for BoxZone
-    minZ: float  -- Minimum Z coordinate for the BoxZone
-    maxZ: float  -- Maximum Z coordinate for the BoxZone
+    debugPoly: boolean -- Toggle debug drawing for CircleZone
 }
 
 parameters= {
