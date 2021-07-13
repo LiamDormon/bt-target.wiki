@@ -10,8 +10,7 @@ bones= {
 }
 
 parameters= {
-    options: table {event: string, icon: string, label: string}
-    job: string -- "all" will represet all jobs
+    options: table {event: string, icon: string, label: string, job: string[]}
     distance: int -- distance between player and the model
 }
 ```
@@ -32,6 +31,12 @@ Citizen.CreateThread(function()
 		icon = "fas fa-door-open",
 		label = "Toggle Door",
                 job = {"all"},
+                shouldShow = function()
+                    if condition then
+                        return true -- Optional function, return true to show, false to hide option. 
+                    end
+                    return false
+                end
 	    },
 	    {
 		event = "unlock",
