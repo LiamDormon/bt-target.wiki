@@ -8,8 +8,7 @@ models= {
 }
 
 parameters= {
-    options: table {event: string, icon: string, label: string}
-    job: string -- "all" will represet all jobs
+    options: table {event: string, icon: string, label: string, job: string[]}
     distance: int -- distance between player and the model
 }
 ```
@@ -28,7 +27,13 @@ Citizen.CreateThread(function()
                 event = "dumpster:search",
                 icon = "fas fa-dumpster",
                 label = "Search Dumpster",
-                job = {"all"}
+                job = {"all"},
+                shouldShow = function()
+                    if condition then
+                        return true -- Optional function, return true to show, false to hide option. 
+                    end
+                    return false
+                end
             },
         },
         distance = 2.5
