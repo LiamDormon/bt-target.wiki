@@ -14,8 +14,7 @@ options = {
 }
 
 parameters= {
-    options: table {event: string, icon: string, label: string}
-    job: string -- "all" will represet all jobs
+    options: table {event: string, icon: string, label: string, job:string, shouldShow: function}
     distance: int -- distance between player and the model
 }
 ```
@@ -36,12 +35,18 @@ Citizen.CreateThread(function()
                 icon = "far fa-clipboard",
                 label = "Sign On",
                 job = {"police", "ambulance", "mechanic"},
+                shouldShow = function()
+                    if condition then
+                        return true -- Optional function, return true to show, false to hide option. 
+                    end
+                    return false
+                end
             },
             {
                 event = "signoff",
                 icon = "far fa-clipboard",
                 label = "Sign Off",
-                job = {"police", "ambulance", "mechanic"},
+                job = {"police", "ambulance", "mechanic"}
             },
         },
         distance = 1.5
