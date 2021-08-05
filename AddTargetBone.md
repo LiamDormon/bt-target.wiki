@@ -30,13 +30,7 @@ Citizen.CreateThread(function()
 		event = "door",
 		icon = "fas fa-door-open",
 		label = "Toggle Door",
-                job = {"all"},
-                shouldShow = function()
-                    if condition then
-                        return true -- Optional function, return true to show, false to hide option. 
-                    end
-                    return false
-                end
+                job = {"all"}
 	    },
 	    {
 		event = "unlock",
