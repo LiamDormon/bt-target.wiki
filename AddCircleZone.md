@@ -28,13 +28,7 @@ Citizen.CreateThread(function()
                 event = "signon",
                 icon = "far fa-clipboard",
                 label = "Sign On",
-                job = {"police", "ambulance", "mechanic"},
-                shouldShow = function()
-                    if condition then
-                        return true -- Optional function, return true to show, false to hide option. 
-                    end
-                    return false
-                end
+                job = {"police", "ambulance", "mechanic"}
             },
             {
                 event = "signoff",
