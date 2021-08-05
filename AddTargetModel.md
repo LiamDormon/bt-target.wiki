@@ -27,13 +27,7 @@ Citizen.CreateThread(function()
                 event = "dumpster:search",
                 icon = "fas fa-dumpster",
                 label = "Search Dumpster",
-                job = {"all"},
-                shouldShow = function()
-                    if condition then
-                        return true -- Optional function, return true to show, false to hide option. 
-                    end
-                    return false
-                end
+                job = {"all"}
             },
         },
         distance = 2.5
